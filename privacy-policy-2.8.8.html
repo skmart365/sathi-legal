@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sathi (সাথী)</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: "Nirmala UI", "Segoe UI", system-ui, sans-serif; max-width: 860px;
+         margin: 0 auto; padding: 24px 18px 60px; line-height: 1.65; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 34px; border-bottom: 1px solid #8884; padding-bottom: 6px; }
+  .muted { opacity: .75; font-size: .95rem; }
+  hr { border: 0; border-top: 1px solid #8884; margin: 44px 0; }
+  a { word-break: break-word; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Sathi (সাথী)</h1>
+<p class="muted">App: <strong>com.skfoundation.sathi</strong> · Version: 2.8.8 · Effective: 29 November 2026<br>
+Operator: <strong>SK Foundation / Chikitsa</strong>, Dhaka, Bangladesh<br>
+Contact: <strong>01615859617</strong> · <strong>skmart365@gmail.com</strong></p>
+
+<h2>১) আমরা কারা</h2>
+<p>সাথী (Sathi) — স্বাস্থ্য-তথ্য, ডায়েরি, হিসাব ও স্থানীয় ব্যবসা-সহায়ক অ্যাপ। পরিচালনায়
+<strong>SK Foundation / Chikitsa</strong>, ঢাকা, বাংলাদেশ।</p>
+
+<h2>২) আমরা কী তথ্য সংগ্রহ করি</h2>
+<ul>
+  <li><strong>অ্যাকাউন্ট/প্রোফাইল:</strong> নাম, ইমেইল, মোবাইল নম্বর, NID নম্বর, ঠিকানা,
+      প্রোফাইল ছবি; পাসওয়ার্ড Supabase Auth-এ হ্যাশ করা থাকে (আমরা প্লেইন পাসওয়ার্ড দেখি না)।</li>
+  <li><strong>ঐচ্ছিক ভেরিফিকেশন:</strong> NID কার্ডের সামনে/পিছনে ও নিজের ছবি — <strong>private</strong>
+      বাকেটে (<code>chk-verify</code>), দেখানো হয় স্বল্পমেয়াদি signed URL দিয়ে; কেবল আপনি ও
+      অনুমোদিত মালিক/এডমিন (যাচাইয়ের জন্য) দেখতে পারেন।</li>
+  <li><strong>আপনার তৈরি কনটেন্ট:</strong> ডায়েরি ও ছবি/PDF/ভিডিও, হিসাবের তথ্য (পক্ষ, পণ্য,
+      ইনভয়েস, লেনদেন), ব্যবসা-হাবের পণ্য/অর্ডার, পোস্ট/মন্তব্য/লাইক।</li>
+  <li><strong>ফোনের কন্টাক্ট (ঐচ্ছিক):</strong> গ্রাহক/সেলার যোগ করার সময় আপনি একটি নাম্বার
+      বাছাই করলে কেবল সেই নাম্বারটিই আপনার রেকর্ডে যোগ হয়; পুরো কন্টাক্ট-তালিকা পড়া বা
+      আপলোড করা হয় না।</li>
+  <li><strong>স্বয়ংক্রিয়:</strong> বিজ্ঞাপনের জন্য Google Mobile Ads (AdMob) ডিভাইস/বিজ্ঞাপন-আইডি,
+      IP ও সাধারণ অ্যাপ-ইভেন্ট প্রসেস করতে পারে। আলাদা অ্যানালিটিক্স/ক্র্যাশ-রিপোর্টিং SDK নেই।</li>
+</ul>
+
+<h2>৩) কেন ব্যবহার করি</h2>
+<p>অ্যাকাউন্ট ও লগইন/OTP চালানো; ডায়েরি, হিসাব ও ব্যবসা-হাবের ফিচার চালানো ও সিঙ্ক;
+আপনার সম্মতিতে অ্যাকাউন্ট ভেরিফাই করা; বিজ্ঞাপন ও কনসেন্ট ব্যবস্থাপনা; প্রতারণা/অপব্যবহার
+ঠেকানো এবং আইনি বাধ্যবাধকতা পালন।</p>
+
+<h2>৪) কোথায় রাখা হয় ও কীভাবে সুরক্ষিত</h2>
+<ul>
+  <li>ক্লাউড: <strong>Supabase</strong> (PostgreSQL + Auth + Storage); সব ট্রান্সপোর্ট <strong>HTTPS</strong>।</li>
+  <li>প্রতিটি ব্যক্তিগত টেবিলে <strong>Row Level Security</strong> — সারি কেবল নিজের (<code>uid = auth.uid()</code>)।</li>
+  <li>NID/selfie <strong>private</strong> বাকেট + signed URL; ডিভাইসের ব্যক্তিগত ক্যাশ Android Keystore
+      (AES-GCM) দিয়ে সিল করা।</li>
+  <li>আমাদের প্রকল্প-হোস্ট ছাড়া অন্য কোথাও আপনার API-কী/সেশন-টোকেন যায় না (Egress Firewall)।</li>
+</ul>
+
+<h2>৫) কার সঙ্গে ভাগ হয়</h2>
+<p>আমরা তথ্য <strong>বিক্রি করি না</strong>। শুধু: Supabase (হোস্টিং/ডেটাবেস প্রসেসর), Google AdMob/UMP
+(বিজ্ঞাপন ও কনসেন্ট), অনুমোদিত মালিক/এডমিন (যাচাই, অভিযোগ তদন্ত ও মডারেশন), এবং আইনি নির্দেশে।</p>
+
+<h2>৬) সংরক্ষণ ও মুছে ফেলা</h2>
+<ul>
+  <li><strong>ইন-অ্যাপ ডিলিট:</strong> প্রোফাইল → <strong>🗑 অ্যাকাউন্ট ও ডেটা মুছুন</strong> — সাথে সাথেই
+      অ্যাকাউন্ট, প্রোফাইল, ব্যক্তিগত সারি ও নিজের ফোল্ডারের ফাইল মুছে যায় (২.৮.৮+)।</li>
+  <li><strong>বিকল্প:</strong> <strong>01615859617</strong> বা <strong>skmart365@gmail.com</strong>-এ
+      “অ্যাকাউন্ট মুছুন” লিখুন; পরিচয় যাচাইয়ের পর সর্বোচ্চ ৩০ দিনের মধ্যে মুছে ফেলা হয়।
+      আইনি/নিরাপত্তা-প্রয়োজনে সীমিত অডিট-লগ কিছুদিন থাকতে পারে।</li>
+  <li>ডিভাইসের ক্যাশ অ্যাপ-আনইনস্টল বা “ক্যাশ পরিষ্কার”-এ মুছে যায়।</li>
+</ul>
+
+<h2>৭) আপনার অধিকার</h2>
+<p>দেখা, সংশোধন, মুছে ফেলা, সম্মতি প্রত্যাহার (⚙️ বিজ্ঞাপন সেটিংস) ও অভিযোগ জানানো।
+অনুরোধে আমরা ৩০ দিনের মধ্যে সাড়া দিই।</p>
+
+<h2>৮) বিজ্ঞাপন ও কনসেন্ট</h2>
+<p>AdMob বিজ্ঞাপন কেবল সাধারণ ব্যবহারকারীর ক্ষেত্রে; মালিক/এডমিন, প্রিমিয়াম ও “বিজ্ঞাপন বন্ধ”
+অ্যাকাউন্টে বিজ্ঞাপন নেই। EEA/UK/সুইজারল্যান্ডে UMP কনসেন্ট-ফর্ম দেখানো হয় এবং প্রোফাইলের
+“⚙️ বিজ্ঞাপন সেটিংস” থেকে যেকোনো সময় বদলানো যায়। Google যেভাবে ডেটা ব্যবহার করে:
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+
+<h2>৯) শিশুদের গোপনীয়তা</h2>
+<p>অ্যাপটি <strong>১৮+</strong> ব্যবহারকারীর জন্য; আমরা জেনেশুনে ১৮ বছরের কম বয়সীর ব্যক্তিগত তথ্য
+সংগ্রহ করি না।</p>
+
+<h2>১০) চিকিৎসা-সংক্রান্ত ডিসক্লেইমার</h2>
+<p>এলোপ্যাথি, হোমিওপ্যাথি, ইউনানি ও কবিরাজি/ঐতিহ্যগত তথ্য <strong>কেবল সাধারণ জ্ঞান ও শিক্ষার</strong>
+জন্য; রোগ নির্ণয়/চিকিৎসায় নিবন্ধিত চিকিৎসকের পরামর্শ বাধ্যতামূলক। জরুরি অবস্থায় <strong>৯৯৯</strong>
+বা নিকটস্থ হাসপাতাল। ঐতিহ্যগত পদ্ধতিতে নিরাময়ের কোনো নিশ্চয়তা দেওয়া হয় না।</p>
+
+<h2>১১) পরিবর্তন ও যোগাযোগ</h2>
+<p>নীতি বদলালে নতুন কার্যকর তারিখসহ এখানে প্রকাশ করা হবে। যোগাযোগ:
+<strong>skmart365@gmail.com</strong> · <strong>01615859617</strong>।
+প্রাইভেসির এই পাতাটিই অ্যাপ ও Play Store-এ ব্যবহৃত একমাত্র নীতি।</p>
+
+<hr>
+
+<h1>Privacy Policy — Sathi (English)</h1>
+<p class="muted">App: com.skfoundation.sathi · Version 2.8.8 · Effective 29 November 2026<br>
+Operator: SK Foundation / Chikitsa, Dhaka, Bangladesh · 01615859617 · skmart365@gmail.com</p>
+
+<h2>1) Who we are</h2>
+<p>Sathi (সাথী) is a health-information, diary, accounting and local-business app operated by
+<strong>SK Foundation / Chikitsa</strong>, Dhaka, Bangladesh.</p>
+
+<h2>2) What we collect</h2>
+<ul>
+  <li><strong>Account/profile (you provide):</strong> name, email, phone, NID number, address,
+      avatar. Passwords are hashed by Supabase Auth; we never see the plain password.</li>
+  <li><strong>Optional verification:</strong> front/back of your NID and a selfie, stored in a
+      <strong>private</strong> bucket (chk-verify) and viewed through short-lived signed URLs;
+      only you and authorised owner/admin staff can see them.</li>
+  <li><strong>Content you create:</strong> diary text and photos/PDF/video, accounting data,
+      business-hub products/orders, posts/comments/likes.</li>
+  <li><strong>Device contacts (optional):</strong> you may pick one saved phone number when adding
+      a party/seller. The full contact list is never read or uploaded.</li>
+  <li><strong>Automatic:</strong> Google Mobile Ads (AdMob) may process device/advertising ID, IP
+      and basic app events to serve ads. No separate analytics or crash-reporting SDK is included.</li>
+</ul>
+
+<h2>3) Why we use it</h2>
+<p>Run the account, login/OTP and security checks; provide and sync diary, accounting and business
+features; verify accounts with your consent; show ads and manage consent; prevent abuse/fraud and
+meet legal duties.</p>
+
+<h2>4) Storage and security</h2>
+<p>Cloud: <strong>Supabase</strong> (PostgreSQL + Auth + Storage), always over HTTPS. Row Level
+Security on every personal table (uid = auth.uid()). NID/selfie use a private bucket + signed URLs.
+The local personal cache is sealed with the Android Keystore (AES-GCM). The app's Egress Firewall
+keeps your API key/session token from going to any host other than our own Supabase project.</p>
+
+<h2>5) Sharing</h2>
+<p>We <strong>do not sell</strong> data. Sharing is limited to Supabase (hosting/DB processor),
+Google AdMob/UMP (ads and consent), authorised owner/admin staff (verification, complaint
+investigation, moderation), and legal orders.</p>
+
+<h2>6) Retention and deletion</h2>
+<ul>
+  <li><strong>In-app deletion:</strong> Profile → <strong>🗑 Delete account &amp; data</strong> deletes
+      your account, profile, personal rows and your own uploaded files immediately (2.8.8+).</li>
+  <li><strong>Alternative:</strong> call <strong>01615859617</strong> or email
+      <strong>skmart365@gmail.com</strong> with “Delete my account”; after identity verification we
+      delete within 30 days. Limited security/audit logs may be retained where legally required.</li>
+  <li>Device cache is removed on uninstall or “Clear cache”.</li>
+</ul>
+
+<h2>7) Your rights</h2>
+<p>Access, correction, deletion, withdrawal of consent (⚙️ Ad settings) and complaints. We respond
+within 30 days.</p>
+
+<h2>8) Ads and consent</h2>
+<p>AdMob ads are shown to ordinary users only; owner/admin, premium and ads-disabled accounts see
+none. In EEA/UK/Switzerland a UMP consent form is shown, and “⚙️ Ad settings” lets you change it at
+any time. How Google uses data:
+<a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+
+<h2>9) Children's privacy</h2>
+<p>The app is for <strong>18+</strong> users; we do not knowingly collect personal information from
+anyone under 18.</p>
+
+<h2>10) Medical disclaimer</h2>
+<p>Allopathy, homeopathy, unani and traditional/kabiraji content is provided <strong>for general
+knowledge and education only</strong>. Always consult a registered physician for diagnosis or
+treatment. In an emergency call <strong>999</strong> or go to the nearest hospital. Traditional
+methods give no guaranteed cure.</p>
+
+<h2>11) Changes and contact</h2>
+<p>We will publish any change here with a new effective date. Contact:
+<strong>skmart365@gmail.com</strong> · <strong>01615859617</strong>. This page is the single policy
+used in the app and on Google Play.</p>
+</body>
+</html>
