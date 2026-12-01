@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy Policy — Sathi (সাথী) 2.8.9</title>
+<style>
+  :root { color-scheme: light dark; }
+  body { font-family: "Nirmala UI", "Segoe UI", system-ui, sans-serif; max-width: 860px;
+         margin: 0 auto; padding: 24px 18px 60px; line-height: 1.7; }
+  h1 { font-size: 1.6rem; margin-bottom: 4px; }
+  h2 { font-size: 1.15rem; margin-top: 30px; border-bottom: 1px solid #8884; padding-bottom: 6px; }
+  .muted { opacity: .75; font-size: .95rem; }
+  a { word-break: break-word; }
+</style>
+</head>
+<body>
+<h1>Privacy Policy — Sathi (সাথী)</h1>
+<p class="muted">App: <strong>com.skfoundation.sathi</strong> · Version: <strong>2.8.9</strong> ·
+Effective: <strong>1 December 2026</strong><br>
+Operator: <strong>SK Foundation / Chikitsa</strong>, Dhaka, Bangladesh<br>
+Contact: <strong>01615859617</strong> · <strong>skmart365@gmail.com</strong></p>
+
+<h2>১) আমরা কারা</h2>
+<p>সাথী (Sathi) — স্বাস্থ্য-তথ্য, ব্যক্তিগত ডায়েরি, হিসাব ও স্থানীয় ব্যবসা-সহায়ক অ্যাপ।
+পরিচালনায় <strong>SK Foundation / Chikitsa</strong>, ঢাকা, বাংলাদেশ।</p>
+
+<h2>২) আমরা কী তথ্য সংগ্রহ করি</h2>
+<ul>
+  <li><strong>অ্যাকাউন্ট/প্রোফাইল:</strong> নাম, ইমেইল, মোবাইল নম্বর, NID নম্বর, ঠিকানা,
+      প্রোফাইল ছবি। পাসওয়ার্ড Supabase Auth-এ হ্যাশ করা থাকে — আমরা প্লেইন পাসওয়ার্ড দেখি না।</li>
+  <li><strong>ঐচ্ছিক ভেরিফিকেশন:</strong> NID কার্ডের সামনে/পিছনে ও নিজের ছবি —
+      <strong>private</strong> বাকেটে (<code>chk-verify</code>), স্বল্পমেয়াদি signed URL দিয়ে দেখা হয়;
+      কেবল আপনি ও অনুমোদিত মালিক/এডমিন (যাচাইয়ের জন্য) দেখতে পারেন।</li>
+  <li><strong>আপনার তৈরি কনটেন্ট:</strong> ডায়েরি ও ছবি/PDF/ভিডিও, হিসাবের তথ্য
+      (পক্ষ, পণ্য, ইনভয়েস, লেনদেন), ব্যবসা-হাবের পণ্য/অর্ডার, পোস্ট/কমেন্ট/লাইক,
+      এবং <strong>🔴 লাইভ সম্প্রচারের ভিডিও ও অডিও-রেকর্ডিং</strong>।</li>
+  <li><strong>ফোনের কন্টাক্ট (ঐচ্ছিক):</strong> গ্রাহক/সেলার যোগ করার সময় Android-এর
+      নিজের ফোন-পিকার থেকে আপনি <strong>একটি নাম্বার</strong> বাছাই করলে কেবল সেটিই
+      আপনার রেকর্ডে যোগ হয়। পুরো কন্টাক্ট-তালিকা পড়া বা আপলোড করা হয় না; অ্যাপ
+      <code>READ_CONTACTS</code> অনুমতিও চায় না।</li>
+  <li><strong>স্বয়ংক্রিয়:</strong> বিজ্ঞাপনের জন্য Google Mobile Ads (AdMob) ডিভাইস/
+      বিজ্ঞাপন-আইডি, IP ও সাধারণ অ্যাপ-ইভেন্ট প্রসেস করতে পারে। আলাদা অ্যানালিটিক্স
+      বা ক্র্যাশ-রিপোর্টিং SDK নেই।</li>
+</ul>
+
+<h2>৩) কেন ব্যবহার করি</h2>
+<p>অ্যাকাউন্ট ও লগইন/OTP চালানো; ডায়েরি, হিসাব ও ব্যবসা-হাবের ফিচার চালানো ও সিঙ্ক;
+আপনার সম্মতিতে অ্যাকাউন্ট ভেরিফাই করা; বিজ্ঞাপন ও কনসেন্ট ব্যবস্থাপনা;
+প্রতারণা/অপব্যবহার ও রিপোর্ট তদন্ত এবং আইনি বাধ্যবাধকতা পালন।</p>
+
+<h2>৪) কোথায় রাখা হয় ও কীভাবে সুরক্ষিত</h2>
+<ul>
+  <li>ক্লাউড: <strong>Supabase</strong> (PostgreSQL + Auth + Storage); সব ট্রান্সপোর্ট <strong>HTTPS</strong>।</li>
+  <li>প্রতিটি ব্যক্তিগত টেবিলে <strong>Row Level Security</strong> — সারি কেবল নিজের
+      (<code>uid = auth.uid()</code>)।</li>
+  <li>NID/selfie <strong>private</strong> বাকেট + signed URL; ডিভাইসের ব্যক্তিগত ক্যাশ
+      Android Keystore (AES-GCM) দিয়ে সিল করা।</li>
+  <li>আমাদের প্রকল্প-হোস্ট ছাড়া অন্য কোথাও আপনার API-কী/সেশন-টোকেন যায় না (Egress Firewall)।</li>
+  <li><strong>স্বচ্ছতা:</strong> ডায়েরির ছবি/ভিডিও, হিসাবের ছবি, পোস্টের ছবি/ভিডিও এবং
+      লাইভ-রেকর্ডিং Supabase Storage-এর <strong>unlisted (guess করা কঠিন) URL</strong>-এ
+      রাখা হয়; লিংক জানা থাকলে যে কেউ তা খুলতে পারে। এগুলো সার্চ-ইঞ্জিনে প্রকাশ করা হয় না।
+      NID/selfie কখনো এই পাবলিক পথে যায় না।</li>
+</ul>
+
+<h2>৫) কার সঙ্গে ভাগ হয়</h2>
+<p>আমরা তথ্য <strong>বিক্রি করি না</strong>। শুধু: Supabase (হোস্টিং/ডেটাবেস প্রসেসর),
+Google AdMob/UMP (বিজ্ঞাপন ও কনসেন্ট), অনুমোদিত মালিক/এডমিন (যাচাই, রিপোর্ট তদন্ত
+ও মডারেশন), এবং আইনি নির্দেশে।</p>
+
+<h2>৬) সংরক্ষণ ও মুছে ফেলা</h2>
+<ul>
+  <li><strong>ইন-অ্যাপ ডিলিট:</strong> প্রোফাইল → <strong>🗑 অ্যাকাউন্ট ও ডেটা মুছুন</strong> —
+      অ্যাকাউন্ট, প্রোফাইল, ব্যক্তিগত সারি, পোস্ট/কমেন্ট, রিপোর্ট/ব্লক ও নিজের
+      ফোল্ডারের ফাইল (NID/selfie, ডায়েরি, লাইভ-রেকর্ডিংসহ) মুছে যায়।</li>
+  <li><strong>বিকল্প:</strong> <strong>01615859617</strong> বা <strong>skmart365@gmail.com</strong>-এ
+      “অ্যাকাউন্ট মুছুন” লিখুন; পরিচয় যাচাইয়ের পর সর্বোচ্চ ৩০ দিনের মধ্যে মুছে ফেলা হয়।
+      আইনি/নিরাপত্তা-প্রয়োজনে সীমিত অডিট-লগ কিছুদিন থাকতে পারে।</li>
+  <li>ডিভাইসের ক্যাশ অ্যাপ-আনইনস্টল বা “ক্যাশ পরিষ্কার”-এ মুছে যায়।</li>
+</ul>
+
+<h2>৭) আপনার অধিকার</h2>
+<p>দেখা, সংশোধন, মুছে ফেলা, সম্মতি প্রত্যাহার (⚙️ বিজ্ঞাপন সেটিংস), ব্লক/আনব্লক ও
+অভিযোগ জানানো। অনুরোধে আমরা ৩০ দিনের মধ্যে সাড়া দিই।</p>
+
+<h2>৮) বিজ্ঞাপন ও কনসেন্ট</h2>
+<p>AdMob বিজ্ঞাপন কেবল সাধারণ ব্যবহারকারীর ক্ষেত্রে; মালিক/এডমিন, প্রিমিয়াম ও
+“বিজ্ঞাপন বন্ধ” অ্যাকাউন্টে বিজ্ঞাপন নেই। EEA/UK/সুইজারল্যান্ডে UMP কনসেন্ট-ফর্ম
+দেখানো হয় এবং প্রোফাইলের “⚙️ বিজ্ঞাপন সেটিংস” থেকে যেকোনো সময় বদলানো যায়।
+Google যেভাবে ডেটা ব্যবহার করে: <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a></p>
+
+<h2>৯) ব্যবহারকারীর কনটেন্ট (UGC) ও মডারেশন</h2>
+<p>পাবলিক পোস্ট, কমেন্ট, লাইভ ও ব্যবসা-হাবের কনটেন্টে নিষিদ্ধ: হয়রানি, হুমকি,
+ঘৃণা, অশ্লীলতা, জাল/প্রতারণা, স্প্যাম, কপিরাইট লঙ্ঘন ও অবৈধ পণ্য/সেবা। প্রতিটি
+পোস্ট/কমেন্ট/লাইভে <strong>🚨 রিপোর্ট</strong> ও <strong>🚫 ব্লক</strong> আছে;
+প্রোফাইলে ব্লক-তালিকা ও আনব্লক আছে। রিপোর্ট মালিক/এডমিন পর্যালোচনা করেন;
+অবৈধ/ক্ষতিকর কনটেন্ট ২৪ ঘণ্টার মধ্যে সরানো হয়। পূর্ণ নীতি:
+<a href="moderation-policy.html">Moderation &amp; Community Policy</a>।
+যোগাযোগ: <strong>skmart365@gmail.com</strong> · <strong>01615859617</strong>।</p>
+
+<h2>১০) শিশুদের গোপনীয়তা</h2>
+<p>অ্যাপটি <strong>১৮+</strong> ব্যবহারকারীর জন্য; আমরা জেনেশুনে ১৮ বছরের কম বয়সীর
+ব্যক্তিগত তথ্য সংগ্রহ করি না।</p>
+
+<h2>১১) চিকিৎসা-সংক্রান্ত ডিসক্লেইমার</h2>
+<p>এলোপ্যাথি, হোমিওপ্যাথি, ইউনানি ও কবিরাজি/ঐতিহ্যগত তথ্য <strong>কেবল সাধারণ জ্ঞান ও
+শিক্ষার</strong> জন্য; রোগ নির্ণয়/চিকিৎসায় নিবন্ধিত চিকিৎসকের পরামর্শ বাধ্যতামূলক।
+জরুরি অবস্থায় <strong>৯৯৯</strong> বা নিকটস্থ হাসপাতাল। ঐতিহ্যগত পদ্ধতিতে নিরাময়ের
+কোনো নিশ্চয়তা দেওয়া হয় না।</p>
+
+<h2>১২) পরিবর্তন ও যোগাযোগ</h2>
+<p>নীতি বদলালে নতুন কার্যকর তারিখসহ এখানে প্রকাশ করা হবে। যোগাযোগ:
+<strong>skmart365@gmail.com</strong> · <strong>01615859617</strong>। এই পাতাটিই
+অ্যাপ ও Google Play-এ ব্যবহৃত একমাত্র গোপনীয়তা নীতি।</p>
+
+<hr>
+<h1>Privacy Policy — Sathi (English)</h1>
+<p class="muted">App: com.skfoundation.sathi · Version 2.8.9 · Effective 1 December 2026<br>
+Operator: SK Foundation / Chikitsa, Dhaka, Bangladesh · 01615859617 · skmart365@gmail.com</p>
+<p>Sathi is a health-information, private diary, accounting and local-business app.
+We collect account/profile data (name, email, phone, NID number, address, avatar);
+optional NID/selfie verification (private bucket, signed URLs); the content you create
+(diary, accounting, business hub, posts/comments, and live video/audio recordings);
+one phone number you pick with Android's phone picker (no READ_CONTACTS permission);
+and AdMob device/advertising ID and IP for ads. We never sell data. Data is stored on
+Supabase over HTTPS with Row Level Security; NID/selfie use a private bucket and signed
+URLs. Diary/accounting/post/live media use unlisted, hard-to-guess storage URLs — anyone
+with the link can open them; they are not indexed, and NID/selfie never use that path.
+Sharing is limited to Supabase, Google AdMob/UMP, authorised owner/admin moderators and
+legal orders. You can delete your account and data in-app (Profile → Delete account &amp; data),
+which removes your profile, personal rows, posts/comments, reports/blocks and your own
+files (including NID/selfie, diary and live recordings), or by email/phone within 30 days.
+Ads are shown only to ordinary users; EEA/UK/Switzerland use a UMP consent form and
+“⚙️ Ad settings”. The app is 18+. Health content is for information/education only;
+always consult a registered physician and call 999 in an emergency. UGC is moderated:
+every post/comment/live has Report/Block, blocked users can be unblocked in the profile,
+and illegal/harmful content is removed within 24 hours. Contact: skmart365@gmail.com ·
+01615859617. This page is the single privacy policy used in the app and on Google Play.</p>
+</body>
+</html>
+
